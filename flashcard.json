@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted, general-purpose programming language."
+  },
+  {
+    "question": "What does CPU stand for?",
+    "answer": "CPU stands for Central Processing Unit."
+  },
+  {
+    "question": "What is a list in Python?",
+    "answer": "A list is an ordered, mutable collection that can store multiple items."
+  }
+]
